@@ -4258,6 +4258,54 @@
   ],
   "blunder_positions": [
     {
+      "fen_before": "r2qkb1r/1bpp1ppp/pp6/n7/2B1P3/2N5/PPP2PPP/R1BQ1RK1 w kq - 2 10",
+      "san": "Bxf7+",
+      "played_uci": "c4f7",
+      "best_uci": "c4d3",
+      "eval_before": "+1.2",
+      "eval_after": "-2.3",
+      "drop_str": "\u22123.5 pawns",
+      "drop_cp": 350,
+      "pattern": "hanging_piece",
+      "color": "white",
+      "move_num": 10,
+      "time_control": "300",
+      "game_date": "2026.12.13",
+      "opponent": "sine_11"
+    },
+    {
+      "fen_before": "r4b1r/1bpp1kpp/pp3q2/n7/4PQ2/2N5/PPP2PPP/R1B2RK1 w - - 6 14",
+      "san": "Nd5",
+      "played_uci": "c3d5",
+      "best_uci": "f4c7",
+      "eval_before": "-2.3",
+      "eval_after": "-4.0",
+      "drop_str": "\u22121.7 pawns",
+      "drop_cp": 172,
+      "pattern": "missed_capture",
+      "color": "white",
+      "move_num": 14,
+      "time_control": "300",
+      "game_date": "2026.12.13",
+      "opponent": "sine_11"
+    },
+    {
+      "fen_before": "r1bqkb1r/pppp1ppp/5n2/8/3QP3/8/PPP2PPP/RNB1KB1R w KQkq - 1 6",
+      "san": "Bg5",
+      "played_uci": "c1g5",
+      "best_uci": "e4e5",
+      "eval_before": "+2.2",
+      "eval_after": "+0.7",
+      "drop_str": "\u22121.5 pawns",
+      "drop_cp": 154,
+      "pattern": "missed_fork",
+      "color": "white",
+      "move_num": 6,
+      "time_control": "300",
+      "game_date": "2026.12.10",
+      "opponent": "ferchoguti"
+    },
+    {
       "fen_before": "1r3rk1/p5p1/1p1q1p1p/2p5/2Pp2P1/3Pnb2/PP1QRB1P/2N1R1K1 w - - 0 24",
       "san": "Rxe3",
       "played_uci": "e2e3",
@@ -12615,65 +12663,30 @@
       "opponent": "Mzareiii",
       "color": "white",
       "time_control": "blitz"
-    },
-    {
-      "move_num": 41,
-      "san": "Bf7",
-      "played_uci": "d5f7",
-      "best_uci": "d5f3",
-      "fen_before": "2k1r3/p2p2r1/1pp5/3B4/8/8/PPP2RPP/5RK1 w - - 0 21",
-      "fen_after": "2k1r3/p2p1Br1/1pp5/8/8/8/PPP2RPP/5RK1 b - - 1 21",
-      "eval_before": "+5.7",
-      "eval_after": "-5.1",
-      "drop_cp": 1000,
-      "drop_str": "\u221210.0 pawns",
-      "pattern": "walked_into_pin",
-      "game_date": "2026.04.25",
-      "opponent": "Mzareiii",
-      "color": "white",
-      "time_control": "blitz"
-    },
-    {
-      "move_num": 48,
-      "san": "Qxb1+",
-      "played_uci": "b2b1",
-      "best_uci": "b2c3",
-      "fen_before": "2kr3r/Qpp1b1pp/3p1p2/3P4/8/2P2P2/Pq1N1B2/1R2K1R1 b - - 1 24",
-      "fen_after": "2kr3r/Qpp1b1pp/3p1p2/3P4/8/2P2P2/P2N1B2/1q2K1R1 w - - 0 25",
-      "eval_before": "+6.0",
-      "eval_after": "-6.1",
-      "drop_cp": 1000,
-      "drop_str": "\u221210.0 pawns",
-      "pattern": "hanging_piece",
-      "game_date": "2026.04.26",
-      "opponent": "stanrodriguesonline",
-      "color": "black",
-      "time_control": "blitz"
-    },
-    {
-      "move_num": 52,
-      "san": "f5",
-      "played_uci": "f6f5",
-      "best_uci": "e7f8",
-      "fen_before": "2krr3/Qpp1b1pp/3p1p2/3P4/8/2P2P2/P4B2/1N1K2R1 b - - 2 26",
-      "fen_after": "2krr3/Qpp1b1pp/3p4/3P1p2/8/2P2P2/P4B2/1N1K2R1 w - - 0 27",
-      "eval_before": "+6.1",
-      "eval_after": "-6.8",
-      "drop_cp": 1000,
-      "drop_str": "\u221210.0 pawns",
-      "pattern": "hanging_piece",
-      "game_date": "2026.04.26",
-      "opponent": "stanrodriguesonline",
-      "color": "black",
-      "time_control": "blitz"
     }
   ],
   "pattern_summary": [
     {
       "pattern": "hanging_piece",
       "label": "Hanging pieces",
-      "count": 147,
+      "count": 146,
       "examples": [
+        {
+          "fen_before": "r2qkb1r/1bpp1ppp/pp6/n7/2B1P3/2N5/PPP2PPP/R1BQ1RK1 w kq - 2 10",
+          "san": "Bxf7+",
+          "played_uci": "c4f7",
+          "best_uci": "c4d3",
+          "eval_before": "+1.2",
+          "eval_after": "-2.3",
+          "drop_str": "\u22123.5 pawns",
+          "drop_cp": 350,
+          "pattern": "hanging_piece",
+          "color": "white",
+          "move_num": 10,
+          "time_control": "300",
+          "game_date": "2026.12.13",
+          "opponent": "sine_11"
+        },
         {
           "fen_before": "r1b1kb1r/ppppqp2/7p/4P1pn/3Q4/6B1/PPP2PPP/RN2KB1R w KQkq - 2 10",
           "san": "e6",
@@ -12785,22 +12798,6 @@
           "time_control": "600",
           "game_date": "2026.11.19",
           "opponent": "GGbenbenben"
-        },
-        {
-          "fen_before": "Nn3b1r/pp4pp/3k4/2pb4/Q2qp3/6P1/P2NPPBP/5RK1 w - - 4 17",
-          "san": "Qxd4",
-          "played_uci": "a4d4",
-          "best_uci": "a4e8",
-          "eval_before": "+3.0",
-          "eval_after": "-0.7",
-          "drop_str": "\u22123.7 pawns",
-          "drop_cp": 368,
-          "pattern": "hanging_piece",
-          "color": "white",
-          "move_num": 17,
-          "time_control": "600",
-          "game_date": "2026.11.18",
-          "opponent": "BackToBlackToBack"
         }
       ]
     },
@@ -12942,8 +12939,24 @@
     {
       "pattern": "missed_fork",
       "label": "Missed forks",
-      "count": 133,
+      "count": 134,
       "examples": [
+        {
+          "fen_before": "r1bqkb1r/pppp1ppp/5n2/8/3QP3/8/PPP2PPP/RNB1KB1R w KQkq - 1 6",
+          "san": "Bg5",
+          "played_uci": "c1g5",
+          "best_uci": "e4e5",
+          "eval_before": "+2.2",
+          "eval_after": "+0.7",
+          "drop_str": "\u22121.5 pawns",
+          "drop_cp": 154,
+          "pattern": "missed_fork",
+          "color": "white",
+          "move_num": 6,
+          "time_control": "300",
+          "game_date": "2026.12.10",
+          "opponent": "ferchoguti"
+        },
         {
           "fen_before": "1r3rk1/p5p1/1p1q1p1p/2p5/2Pp2P1/3Pnb2/PP1QRB1P/2N1R1K1 w - - 0 24",
           "san": "Rxe3",
@@ -13055,30 +13068,30 @@
           "time_control": "300",
           "game_date": "2026.12.03",
           "opponent": "Pedrononstop"
-        },
-        {
-          "fen_before": "r4rk1/p1p2ppp/2pb1nb1/4N1B1/6P1/2N4P/PPP1PP2/2KR3R w - - 3 15",
-          "san": "Nxc6",
-          "played_uci": "e5c6",
-          "best_uci": "g5f6",
-          "eval_before": "+4.4",
-          "eval_after": "+2.3",
-          "drop_str": "\u22122.1 pawns",
-          "drop_cp": 212,
-          "pattern": "missed_fork",
-          "color": "white",
-          "move_num": 15,
-          "time_control": "600",
-          "game_date": "2026.12.01",
-          "opponent": "mohamedwhaed"
         }
       ]
     },
     {
       "pattern": "missed_capture",
       "label": "Missed free captures",
-      "count": 39,
+      "count": 40,
       "examples": [
+        {
+          "fen_before": "r4b1r/1bpp1kpp/pp3q2/n7/4PQ2/2N5/PPP2PPP/R1B2RK1 w - - 6 14",
+          "san": "Nd5",
+          "played_uci": "c3d5",
+          "best_uci": "f4c7",
+          "eval_before": "-2.3",
+          "eval_after": "-4.0",
+          "drop_str": "\u22121.7 pawns",
+          "drop_cp": 172,
+          "pattern": "missed_capture",
+          "color": "white",
+          "move_num": 14,
+          "time_control": "300",
+          "game_date": "2026.12.13",
+          "opponent": "sine_11"
+        },
         {
           "fen_before": "3r2k1/1pp2pb1/p6p/4pp2/5Pb1/2N3P1/PPP3BP/2K4R w - - 0 19",
           "san": "Nd5",
@@ -13194,30 +13207,13 @@
           "opponent": "kalrasunil63",
           "color": "black",
           "time_control": "blitz"
-        },
-        {
-          "move_num": 36,
-          "san": "Bxd6",
-          "played_uci": "f8d6",
-          "best_uci": "f6f3",
-          "fen_before": "1k2rb1r/p4ppp/Qp1P1q1n/P7/3p4/2P1BB2/5PPP/R3K2R b KQ - 0 18",
-          "fen_after": "1k2r2r/p4ppp/Qp1b1q1n/P7/3p4/2P1BB2/5PPP/R3K2R w KQ - 0 19",
-          "eval_before": "+8.4",
-          "eval_after": "M-1",
-          "drop_cp": 1200,
-          "drop_str": "losing (forced mate)",
-          "pattern": "missed_capture",
-          "game_date": "2023.05.31",
-          "opponent": "CrazyChessCafe",
-          "color": "black",
-          "time_control": "blitz"
         }
       ]
     },
     {
       "pattern": "walked_into_pin",
       "label": "Walked into pins",
-      "count": 33,
+      "count": 32,
       "examples": [
         {
           "move_num": 42,
@@ -13390,5 +13386,5 @@
       "issue": "below 45%"
     }
   ],
-  "daily_learn_last_run": "2026-12-13"
+  "daily_learn_last_run": "2026-12-14"
 }
